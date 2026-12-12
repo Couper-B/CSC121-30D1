@@ -1,0 +1,23 @@
+[
+    {
+        "title": "minecraft",
+        "platform": "pc",
+        "genre": "simulation",
+        "status": "Playing",
+        "date_added": "2026-12-11"
+    },
+    {
+        "title": "minecraft",
+        "platform": "xbox",
+        "genre": "simulation",
+        "status": "Playing",
+        "date_added": "2026-12-11"
+    },
+    {
+        "title": "minecraft",
+        "platform": "playstation",
+        "genre": "simulation",
+        "status": "Playing",
+        "date_added": "2026-12-11"
+    }
+]
